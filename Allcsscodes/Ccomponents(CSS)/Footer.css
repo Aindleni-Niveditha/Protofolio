@@ -1,0 +1,121 @@
+/* ============================
+   💫 Footer Section — Final Template-Perfect Alignment
+============================ */
+.footer {
+  background: #000;
+  color: #fff;
+  width: 100%;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+/* --- Container --- */
+.footer-container {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 0 24px;
+}
+
+/* --- Title --- */
+.footer-title {
+  font-family: "Poppins", sans-serif;
+  font-size: 2.8rem;
+  letter-spacing: 0.3px;
+  display: inline-block;
+  white-space: nowrap;
+  margin-bottom: 4px;
+}
+
+.footer-title .light-text {
+  color: #bfbfbf;
+  font-weight: 400;
+  margin-right: -5px; /* removes space between Get & in */
+}
+
+.footer-title .highlight {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* --- Subtext --- */
+.footer-subtext {
+  font-size: 0.9rem;
+  color: #bfbfbf;
+  font-weight: 300;
+  margin-top: 0;
+  margin-bottom: 8px;
+  width: 260px; /* ✅ Matches the title width */
+  text-align: center;
+}
+
+/* --- Icons --- */
+.footer-icons {
+  display: flex;
+  justify-content: space-between; /* ✅ Even distribution */
+  align-items: center;
+  margin-top: 6px;
+  width: 260px; /* ✅ Same as title/subtext width */
+}
+
+.footer-icon {
+  color: #cfcfcf;
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.footer-icon:hover {
+  color: #e63dd8;
+  transform: scale(1.1);
+}
+
+/* --- Credit --- */
+.footer-credit {
+  margin-top: 18px;
+  font-size: 0.8rem;
+  color: #bfbfbf;
+  font-weight: 400;
+  width: 260px; /* ✅ Same left-right padding as title */
+  text-align: center;
+}
+
+.footer-credit .heart {
+  color: #e63dd8;
+  margin: 0 4px;
+}
+
+.footer-credit .highlight {
+  color: #fff;
+  font-weight: 600;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .footer {
+    height: auto;
+    padding: 60px 0;
+  }
+
+  .footer-title {
+    font-size: 2.2rem;
+  }
+
+  .footer-icons {
+    width: 200px;
+  }
+
+  .footer-subtext,
+  .footer-credit {
+    width: 200px;
+  }
+
+  .footer-credit {
+    font-size: 0.75rem;
+  }
+}

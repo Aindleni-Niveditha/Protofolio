@@ -1,0 +1,34 @@
+:root {
+  --page-padding-x: 88px;
+  --page-padding-y: 120px;
+  --max-width: 1600px;
+  --main-bg: #000;
+  --main-text: #fff;
+  --accent: #e63dd8;
+}
+.section {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding-left: var(--page-padding-x);
+  padding-right: var(--page-padding-x);
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--main-bg);
+  color: var(--main-text);
+  font-family: "Poppins", sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/* Responsive grid update for small screens */
+@media (max-width: 768px) {
+  :root {
+    --page-padding-x: 20px;
+    --page-padding-y: 80px;
+  }
+}

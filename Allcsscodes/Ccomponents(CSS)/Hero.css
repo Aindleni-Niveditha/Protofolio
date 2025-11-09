@@ -1,0 +1,87 @@
+/* ============================
+   🏠 HERO SECTION — CENTERED TEXT + VECTOR
+============================ */
+.hero {
+  height: 100vh;
+  width: 100%;
+  background: #000;
+  color: #fff;
+
+  /* ✅ Centers content both horizontally and vertically */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hero text container */
+.hero-content {
+  max-width: 880px;
+}
+
+/* Line 1 */
+.hero h1 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 1.4;
+  color: #b3b3b3; /* light gray */
+  margin-bottom: 14px;
+}
+
+/* Line 2 */
+.hero h2 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 56px;
+  color: #ffffff;
+  margin: 0;
+}
+
+/* Highlight text (UI/UX) */
+.hero span {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* ↓ Arrow centered below text */
+.scroll-icon {
+  position: absolute;
+  left: 50%;
+  bottom: 40px;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  animation: bounce 1.5s infinite;
+  opacity: 0.9;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+
+.scroll-icon:hover {
+  transform: translateX(-50%) translateY(4px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .hero h1 {
+    font-size: 32px;
+  }
+  .hero h2 {
+    font-size: 44px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 24px;
+  }
+  .hero h2 {
+    font-size: 32px;
+  }
+}

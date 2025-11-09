@@ -1,0 +1,226 @@
+/* ============================
+   👥 CLIENTS SECTION — Aligned with Header Grid (88px)
+============================ */
+.clients {
+  width: 100%;
+  background: #000;
+  color: #fff;
+  box-sizing: border-box;
+  padding-top: var(--page-padding-y);
+  padding-bottom: var(--page-padding-y);
+}
+
+/* Section Title */
+.clients-title {
+  font-family: "Poppins", sans-serif;
+  font-size: 2rem;
+  line-height: 1.4;
+  margin-bottom: 80px;
+  text-align: left;
+  max-width: 540px;
+}
+
+/* “Some of” — light gray */
+.clients-title .light-text {
+  color: #9a9a9a;
+  font-weight: 400;
+}
+
+/* Bold white text */
+.clients-title .bold-text {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Optional fine-tuning between lines */
+.clients-title br {
+  line-height: 2;
+}
+
+/* --- Logos Row --- */
+.clients-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between; /* evenly spread logos on desktop */
+  align-items: center;
+  gap: clamp(3rem, 6vw, 8rem);
+}
+
+/* Individual logo container */
+.client-logo img {
+  height: clamp(40px, 4vw, 70px);
+  width: auto;
+  opacity: 0.85;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.client-logo img:hover {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+/* ============================
+   📱 Responsive Layout (Tablet & Mobile)
+============================ */
+@media (max-width: 1024px) {
+  .clients-title {
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .clients {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+
+  .clients-title {
+    font-size: 1.6rem;
+    text-align: center;
+    margin-bottom: 50px;
+  }
+
+  /* ✅ Stack logos vertically with equal spacing */
+  .clients-logos {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2.5rem; /* equal vertical spacing between all logos */
+  }
+
+  .client-logo img {
+    height: 60px;
+    width: auto;
+  }
+
+  .clients-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: var(--page-padding-x, 80px);
+    padding-right: var(--page-padding-x, 80px);
+    box-sizing: border-box;
+  }
+}
+
+/* ============================
+   💬 Modal Popup — Glassmorphic Style
+============================ */
+.client-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal-content {
+  position: relative;
+  background: rgba(25, 25, 25, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 48px 56px;
+  width: 90%;
+  max-width: 460px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+  animation: popUp 0.35s ease;
+}
+
+@keyframes popUp {
+  from { opacity: 0; transform: translateY(40px) scale(0.9); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* --- Typography --- */
+.modal-content h3 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+  color: #fff;
+  letter-spacing: 0.5px;
+}
+
+.modal-content p {
+  color: #cfcfcf;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 28px;
+  font-weight: 400;
+}
+
+/* --- View Website Button --- */
+.view-link {
+  display: inline-block;
+  color: #fff;
+  text-decoration: none;
+  border: 1.5px solid rgba(255, 255, 255, 0.6);
+  border-radius: 50px;
+  padding: 12px 30px;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.view-link:hover {
+  background: #e63dd8;
+  border-color: #e63dd8;
+  color: #fff;
+  box-shadow: 0 0 15px rgba(230, 61, 216, 0.4);
+}
+
+/* --- Close Button --- */
+.close-btn {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  color: #fff;
+  font-size: 1.4rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.close-btn:hover {
+  background: #e63dd8;
+  transform: rotate(90deg);
+}
+
+/* 📱 Responsive Popup */
+@media (max-width: 768px) {
+  .modal-content {
+    padding: 32px 28px;
+    max-width: 90%;
+  }
+
+  .modal-content h3 {
+    font-size: 1.3rem;
+  }
+
+  .modal-content p {
+    font-size: 0.95rem;
+  }
+
+  .view-link {
+    padding: 10px 24px;
+    font-size: 0.9rem;
+  }
+}

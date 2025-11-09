@@ -1,0 +1,295 @@
+/* ============================
+   🎨 Works Section (Grid-Aligned to Header)
+============================ */
+.works {
+  width: 100%;
+  background: #000;
+  color: #fff;
+  padding: 120px 0;
+  box-sizing: border-box;
+}
+
+/* ✅ Matches Header Padding */
+.works-container {
+  width: 100%;
+  padding-left: 88px;
+  padding-right: 88px;
+  box-sizing: border-box;
+}
+
+/* --- Section Title --- */
+.works-title {
+  font-family: "Poppins", sans-serif;
+  font-size: 2.6rem;
+  font-weight: 600;
+  margin-bottom: 120px;
+  text-align: left;
+  color: #fff;
+}
+
+.light-text {
+  color: #9a9a9a;
+  font-weight: 400;
+}
+
+.white-text {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* --- Work Rows --- */
+.work-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 140px;
+  gap: 40px;
+}
+
+.work-row.reverse {
+  flex-direction: row-reverse;
+}
+
+/* --- Image --- */
+.work-image {
+  flex: 1;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.work-row.reverse .work-image {
+  justify-content: flex-end;
+}
+
+.work-image img {
+  width: 520px;
+  height: auto;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.work-image img:hover {
+  transform: scale(1.03);
+}
+
+/* --- Text --- */
+.work-info {
+  flex: 1;
+  max-width: 520px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.work-subtitle {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  opacity: 0.9;
+}
+
+.work-desc {
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.work-desc .light-text {
+  color: #bfbfbf;
+  font-weight: 400;
+}
+
+.work-desc .bold-white {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.work-type {
+  font-size: 0.9rem;
+  color: #9a9a9a;
+  margin-bottom: 35px;
+}
+
+/* --- Button --- */
+.work-btn {
+  background: transparent;
+  border: 1.5px solid #fff;
+  color: #fff;
+  padding: 10px 22px;
+  border-radius: 40px;
+  font-size: 0.9rem;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  align-self: flex-start;
+}
+
+.work-btn:hover {
+  background: #e63dd8;
+  border-color: #e63dd8;
+  color: #fff;
+}
+
+/* ============================
+   📱 Responsive
+============================ */
+@media (max-width: 1200px) {
+  .works-container {
+    padding-left: 60px;
+    padding-right: 60px;
+  }
+
+  .work-row {
+    gap: 60px;
+  }
+
+  .work-image img {
+    width: 460px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .works-container {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  .works-title {
+    text-align: center;
+  }
+
+  .work-row,
+  .work-row.reverse {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .work-info {
+    text-align: center;
+    align-items: center;
+  }
+
+  .work-btn {
+    align-self: center;
+  }
+
+  .work-image img {
+    width: 100%;
+    max-width: 500px;
+  }
+}
+
+@media (max-width: 768px) {
+  .works-container {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .works-title {
+    text-align: center;
+    font-size: 2rem;
+  }
+
+  .work-row {
+    gap: 40px;
+  }
+}
+
+/* ============================
+   💬 Popup Modal for Works
+============================ */
+.work-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal-content {
+  position: relative;
+  background: rgba(25, 25, 25, 0.8);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 48px 56px;
+  width: 90%;
+  max-width: 480px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+  animation: popUp 0.35s ease;
+}
+
+@keyframes popUp {
+  from { opacity: 0; transform: translateY(40px) scale(0.9); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.modal-content h3 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+  color: #fff;
+}
+
+.modal-content p {
+  color: #cfcfcf;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+/* --- Close Button --- */
+.close-btn {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  color: #fff;
+  font-size: 1.4rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.close-btn:hover {
+  background: #e63dd8;
+  transform: rotate(90deg);
+}
+
+/* --- Responsive Popup --- */
+@media (max-width: 768px) {
+  .modal-content {
+    padding: 32px 28px;
+    max-width: 90%;
+  }
+
+  .modal-content h3 {
+    font-size: 1.3rem;
+  }
+
+  .modal-content p {
+    font-size: 0.95rem;
+  }
+}

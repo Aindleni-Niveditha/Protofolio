@@ -1,0 +1,41 @@
+/* ============================
+   🌐 GLOBAL LAYOUT GRID SYSTEM
+   Matches Header padding: 28px 88px
+============================ */
+:root {
+  --page-padding-x: 88px;   /* ✅ same as header left/right padding */
+  --page-padding-y: 120px;  /* vertical spacing between sections */
+  --max-width: 1600px;
+  --main-bg: #000;
+  --main-text: #fff;
+  --accent: #e63dd8;
+}
+
+/* Universal container */
+.section {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding-left: var(--page-padding-x);
+  padding-right: var(--page-padding-x);
+  box-sizing: border-box;
+}
+
+/* General resets */
+body {
+  margin: 0;
+  background: var(--main-bg);
+  color: var(--main-text);
+  font-family: "Poppins", sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+/* Responsive grid update for small screens */
+@media (max-width: 768px) {
+  :root {
+    --page-padding-x: 20px; /* ✅ matches header on mobile */
+    --page-padding-y: 80px;
+  }
+}

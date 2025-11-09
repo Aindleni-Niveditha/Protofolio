@@ -1,0 +1,165 @@
+/* ============================
+   💫 About Me Section — Grid-Aligned to Header
+============================ */
+.about {
+  width: 100%;
+  background: #000;
+  color: #fff;
+
+  /* 👇 Matches header grid spacing */
+  padding-left: 88px;   /* aligns with "Dezign" */
+  padding-right: 88px;  /* aligns with "About" nav item */
+  padding-top: 120px;
+  padding-bottom: 120px;
+
+  box-sizing: border-box;
+}
+
+/* --- Layout Wrapper --- */
+.about-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  flex-wrap: wrap;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* --- Text Section --- */
+.about-text {
+  flex: 1;
+  max-width: 540px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: 210px; /* desktop balance */
+}
+
+.about-subtitle {
+  font-size: 0.75rem;
+  color: #ffffff;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.about-desc {
+  font-size: 1.15rem;
+  color: #bfbfbf;
+  line-height: 1.8;
+  font-weight: 400;
+  text-align: left;
+}
+
+.about-desc .bold-white {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* --- Image Section --- */
+.about-images {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  gap: 24px;
+  flex: 1;
+  position: relative;
+}
+
+.image-column {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  position: relative;
+}
+
+/* 🎸 Music Image (large) */
+.about-img.large {
+  width: 240px;
+  height: auto;
+  border-radius: 18px;
+  object-fit: cover;
+  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.1);
+  transition: transform 0.3s ease;
+  position: relative;
+  top: 165px; /* balance with text */
+  z-index: 2;
+}
+
+/* 🎮 Gaming + 🏔️ Travel Images */
+.about-img.small {
+  width: 240px;
+  height: auto;
+  border-radius: 18px;
+  object-fit: cover;
+  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.about-img:hover {
+  transform: scale(1.03);
+}
+
+/* ============================
+   📱 Responsive Layout
+============================ */
+@media (max-width: 1024px) {
+  .about {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  .about-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .about-text {
+    margin-top: 0;
+    align-items: center;
+  }
+
+  .about-desc {
+    text-align: center;
+  }
+
+  .about-images {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px; /* ✅ added for better spacing between images */
+  }
+
+  .about-img.large {
+    top: 0;
+  }
+
+  .about-img {
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .about {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .about-subtitle {
+    font-size: 0.7rem;
+  }
+
+  .about-desc {
+    font-size: 1rem;
+  }
+
+  .about-images {
+    gap: 32px; /* ✅ added small gap improvement for mobile */
+  }
+}
